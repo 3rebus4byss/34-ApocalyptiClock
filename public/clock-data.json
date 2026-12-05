@@ -1,8 +1,8 @@
 {
   "baseline": 85.0,
-  "rotation_index": 4,
-  "last_run_category": "biosecurity",
-  "last_run_time": "2026-12-04 20:18:01 UTC",
+  "rotation_index": 5,
+  "last_run_category": "ai_risk",
+  "last_run_time": "2026-12-05 05:52:31 UTC",
   "categories": {
     "nuclear": {
       "label": "Nuclear",
@@ -31,7 +31,7 @@
     "ai_risk": {
       "label": "AI Risk",
       "cumulative_delta": -0.2,
-      "last_attempted": "2026-11-30 20:49:16 UTC",
+      "last_attempted": "2026-12-05 05:52:31 UTC",
       "last_updated": "2026-10-17 18:09:07 UTC"
     },
     "human_factors": {
@@ -42,11 +42,6 @@
     }
   },
   "history": [
-    {
-      "time": "2026-11-10 02:31:38 UTC",
-      "category": "ai_risk",
-      "status": "no_data"
-    },
     {
       "time": "2026-11-10 12:04:31 UTC",
       "category": "human_factors",
@@ -508,6 +503,11 @@
     {
       "time": "2026-12-04 20:18:01 UTC",
       "category": "biosecurity",
+      "status": "no_data"
+    },
+    {
+      "time": "2026-12-05 05:52:31 UTC",
+      "category": "ai_risk",
       "status": "no_data"
     }
   ]
