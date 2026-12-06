@@ -1,8 +1,8 @@
 {
   "baseline": 85.0,
-  "rotation_index": 1,
-  "last_run_category": "nuclear",
-  "last_run_time": "2026-12-06 01:28:40 UTC",
+  "rotation_index": 2,
+  "last_run_category": "conflict",
+  "last_run_time": "2026-12-06 12:52:08 UTC",
   "categories": {
     "nuclear": {
       "label": "Nuclear",
@@ -12,9 +12,9 @@
     },
     "conflict": {
       "label": "Conflict",
-      "cumulative_delta": 2.0,
-      "last_attempted": "2026-12-03 17:46:42 UTC",
-      "last_updated": "2026-11-29 12:55:53 UTC"
+      "cumulative_delta": 2.1,
+      "last_attempted": "2026-12-06 12:52:08 UTC",
+      "last_updated": "2026-12-06 12:52:08 UTC"
     },
     "climate": {
       "label": "Climate",
@@ -42,22 +42,6 @@
     }
   },
   "history": [
-    {
-      "time": "2026-11-11 04:31:45 UTC",
-      "category": "conflict",
-      "status": "updated",
-      "delta": 0.0,
-      "direction": "steady",
-      "rationale": "Headlines report on ongoing situations like the Iran war and potential renewed conflict in Tigray, and also on diplomatic efforts, but present no significant new escalation or de-escalation events beyond what has already been assessed.",
-      "sources": [
-        "https://www.bbc.co.uk/news/articles/cwm262pzezy0o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/11/aje-onl-nf_iran-opens-training-camp-for-women-101126?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/11/11/tigray-displaced-families-fear-renewed-war-as-hopes-of-returning-home-fade?traffic_source=rss",
-        "https://www.aljazeera.com/news/liveblog/2026/11/11/iran-war-live-hegseth-survives-impeachment-bid-iran-denies-us-talks?traffic_source=rss",
-        "https://www.npr.org/2026/11/10/nx-s1-6034616/kushner-and-witkoff-renew-peace-talks-to-end-war-between-russia-and-ukraine"
-      ],
-      "data_source": "rss"
-    },
     {
       "time": "2026-11-11 15:49:48 UTC",
       "category": "climate",
@@ -509,6 +493,19 @@
       "time": "2026-12-06 01:28:40 UTC",
       "category": "nuclear",
       "status": "no_data"
+    },
+    {
+      "time": "2026-12-06 12:52:08 UTC",
+      "category": "conflict",
+      "status": "updated",
+      "delta": 0.1,
+      "direction": "worse",
+      "rationale": "Headlines indicate the potential expansion of the Gulf war and reports of individuals dying on the front lines of Russia's war, suggesting a continued and potentially widening scope of active conflicts.",
+      "sources": [
+        "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+        "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries"
+      ],
+      "data_source": "rss"
     }
   ]
 }
