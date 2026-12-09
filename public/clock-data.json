@@ -1,8 +1,8 @@
 {
   "baseline": 85.0,
-  "rotation_index": 1,
-  "last_run_category": "nuclear",
-  "last_run_time": "2026-12-08 23:04:03 UTC",
+  "rotation_index": 2,
+  "last_run_category": "conflict",
+  "last_run_time": "2026-12-09 09:26:23 UTC",
   "categories": {
     "nuclear": {
       "label": "Nuclear",
@@ -12,9 +12,9 @@
     },
     "conflict": {
       "label": "Conflict",
-      "cumulative_delta": 2.1,
-      "last_attempted": "2026-12-06 12:52:08 UTC",
-      "last_updated": "2026-12-06 12:52:08 UTC"
+      "cumulative_delta": 2.4,
+      "last_attempted": "2026-12-09 09:26:23 UTC",
+      "last_updated": "2026-12-09 09:26:23 UTC"
     },
     "climate": {
       "label": "Climate",
@@ -42,19 +42,6 @@
     }
   },
   "history": [
-    {
-      "time": "2026-11-13 11:51:09 UTC",
-      "category": "conflict",
-      "status": "updated",
-      "delta": -0.4,
-      "direction": "worse",
-      "rationale": "The headlines indicate a significant escalation in the Gaza conflict with an Israeli airstrike on a hospital resulting in fatalities, and a reported increase in the Ukraine conflict with the capture of a prisoner of war from a new recruitment source.",
-      "sources": [
-        "https://www.theguardian.com/world/2026/nov/12/israeli-airstrike-nasser-hospital-gaza-kills-surgeon",
-        "https://www.theguardian.com/world/2026/nov/11/ukraine-indonesian-pow-prisoner-of-war-russia"
-      ],
-      "data_source": "rss"
-    },
     {
       "time": "2026-11-13 19:11:56 UTC",
       "category": "climate",
@@ -499,6 +486,23 @@
       "time": "2026-12-08 23:04:03 UTC",
       "category": "nuclear",
       "status": "no_data"
+    },
+    {
+      "time": "2026-12-09 09:26:23 UTC",
+      "category": "conflict",
+      "status": "updated",
+      "delta": 0.25,
+      "direction": "worse",
+      "rationale": "New headlines indicate a far-right political shift in Germany, new US sanctions on Iran, a Houthi missile attack in Saudi Arabia, and confirmed suicides among US sailors due to the Iran war, all suggesting a significant worsening of global conflict dynamics.",
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+        "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+        "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+        "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides"
+      ],
+      "data_source": "rss"
     }
   ]
 }
