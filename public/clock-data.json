@@ -1,8 +1,8 @@
 {
   "baseline": 85.0,
-  "rotation_index": 1,
-  "last_run_category": "nuclear",
-  "last_run_time": "2026-12-18 17:21:46 UTC",
+  "rotation_index": 2,
+  "last_run_category": "conflict",
+  "last_run_time": "2026-12-18 23:22:46 UTC",
   "categories": {
     "nuclear": {
       "label": "Nuclear",
@@ -13,8 +13,8 @@
     "conflict": {
       "label": "Conflict",
       "cumulative_delta": 2.4,
-      "last_attempted": "2026-12-17 04:32:23 UTC",
-      "last_updated": "2026-12-17 04:32:23 UTC"
+      "last_attempted": "2026-12-18 23:22:46 UTC",
+      "last_updated": "2026-12-18 23:22:46 UTC"
     },
     "climate": {
       "label": "Climate",
@@ -42,20 +42,6 @@
     }
   },
   "history": [
-    {
-      "time": "2026-11-19 22:55:21 UTC",
-      "category": "conflict",
-      "status": "updated",
-      "delta": 0.0,
-      "direction": "steady",
-      "rationale": "Headlines indicate ongoing diplomatic efforts for Ukraine, continued underground fighting, and US political maneuvering regarding war powers, but these represent continuations of existing conflicts and do not signal a significant new escalation or de-escalation.",
-      "sources": [
-        "https://www.bbc.co.uk/news/articles/ckzd9nln5e6go?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/videos/c8p3vw4q6nzzo?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/11/19/senate-republicans-in-us-reject-measure-to-limit-trumps-war-powers-in-iran?traffic_source=rss"
-      ],
-      "data_source": "rss"
-    },
     {
       "time": "2026-11-20 05:36:14 UTC",
       "category": "climate",
@@ -509,6 +495,19 @@
       "time": "2026-12-18 17:21:46 UTC",
       "category": "nuclear",
       "status": "no_data"
+    },
+    {
+      "time": "2026-12-18 23:22:46 UTC",
+      "category": "conflict",
+      "status": "updated",
+      "delta": 0.0,
+      "direction": "steady",
+      "rationale": "The headlines report new US sanctions on Cuba and ongoing concerns about the UAE's role in the Sudan civil war, which are continuations of existing conflict dynamics rather than significant new escalations. The India coal mine explosion is a tragic industrial accident, not a conflict event.",
+      "sources": [
+        "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+        "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+      ],
+      "data_source": "rss"
     }
   ]
 }
