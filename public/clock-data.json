@@ -1,8 +1,8 @@
 {
   "baseline": 85.0,
-  "rotation_index": 1,
-  "last_run_category": "nuclear",
-  "last_run_time": "2026-12-21 20:48:48 UTC",
+  "rotation_index": 2,
+  "last_run_category": "conflict",
+  "last_run_time": "2026-12-22 05:26:38 UTC",
   "categories": {
     "nuclear": {
       "label": "Nuclear",
@@ -12,9 +12,9 @@
     },
     "conflict": {
       "label": "Conflict",
-      "cumulative_delta": 2.4,
-      "last_attempted": "2026-12-20 09:54:34 UTC",
-      "last_updated": "2026-12-20 09:54:34 UTC"
+      "cumulative_delta": 3.0,
+      "last_attempted": "2026-12-22 05:26:38 UTC",
+      "last_updated": "2026-12-22 05:26:38 UTC"
     },
     "climate": {
       "label": "Climate",
@@ -42,21 +42,6 @@
     }
   },
   "history": [
-    {
-      "time": "2026-11-24 19:18:38 UTC",
-      "category": "conflict",
-      "status": "updated",
-      "delta": 0.0,
-      "direction": "steady",
-      "rationale": "Headlines discuss ongoing conflicts and their impacts, including landmine casualties in Syria, the spread of the Ukraine war to Libya, and accusations regarding Israeli actions, but these do not represent a significant new escalation or de-escalation beyond what has already been accounted for in previous checks.",
-      "sources": [
-        "https://www.bbc.co.uk/news/articles/c893rl37ywdgo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/11/24/israels-ben-gvir-accused-of-seeking-religious-war-over-mosque-raids?traffic_source=rss",
-        "https://www.aljazeera.com/video/inside-story/2026/11/24/is-libya-a-new-front-in-the-ukraine-war?traffic_source=rss"
-      ],
-      "data_source": "rss"
-    },
     {
       "time": "2026-11-25 03:23:00 UTC",
       "category": "climate",
@@ -493,6 +478,20 @@
       "time": "2026-12-21 20:48:48 UTC",
       "category": "nuclear",
       "status": "no_data"
+    },
+    {
+      "time": "2026-12-22 05:26:38 UTC",
+      "category": "conflict",
+      "status": "updated",
+      "delta": 0.6,
+      "direction": "worse",
+      "rationale": "The IRGC's claim of an attack on Kuwait and subsequent Iranian deaths in an Iraqi strike represent a significant escalation of the Iran war, directly involving new state actors and increased casualties.",
+      "sources": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss"
+      ],
+      "data_source": "rss"
     }
   ]
 }
