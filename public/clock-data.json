@@ -1,8 +1,8 @@
 {
   "baseline": 85.0,
-  "rotation_index": 1,
-  "last_run_category": "nuclear",
-  "last_run_time": "2026-12-23 21:01:59 UTC",
+  "rotation_index": 2,
+  "last_run_category": "conflict",
+  "last_run_time": "2026-12-24 04:49:05 UTC",
   "categories": {
     "nuclear": {
       "label": "Nuclear",
@@ -12,9 +12,9 @@
     },
     "conflict": {
       "label": "Conflict",
-      "cumulative_delta": 3.0,
-      "last_attempted": "2026-12-22 05:26:38 UTC",
-      "last_updated": "2026-12-22 05:26:38 UTC"
+      "cumulative_delta": 3.5,
+      "last_attempted": "2026-12-24 04:49:05 UTC",
+      "last_updated": "2026-12-24 04:49:05 UTC"
     },
     "climate": {
       "label": "Climate",
@@ -42,20 +42,6 @@
     }
   },
   "history": [
-    {
-      "time": "2026-11-27 02:39:51 UTC",
-      "category": "conflict",
-      "status": "updated",
-      "delta": 0.0,
-      "direction": "steady",
-      "rationale": "Headlines indicate ongoing conflicts such as the Iran war and the situation in Ukraine, with reports of casualties and continued accusations, but these do not represent a significant new escalation or de-escalation beyond what has already been factored into the cumulative standing.",
-      "sources": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/27/inside-ukraines-power-crisis-amid-its-war-with-russia?traffic_source=rss",
-        "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious?traffic_source=rss",
-        "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report"
-      ],
-      "data_source": "rss"
-    },
     {
       "time": "2026-11-27 13:27:39 UTC",
       "category": "climate",
@@ -483,6 +469,20 @@
       "rationale": "The headline discusses Ukraine's development of a ballistic missile, which is a conventional weapon advancement and does not directly escalate nuclear tensions or capabilities as previously assessed regarding North Korea's nuclear ambitions.",
       "sources": [
         "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+      ],
+      "data_source": "rss"
+    },
+    {
+      "time": "2026-12-24 04:49:05 UTC",
+      "category": "conflict",
+      "status": "updated",
+      "delta": 0.5,
+      "direction": "worse",
+      "rationale": "Recent headlines indicate intensified Russian strikes across Ukraine, including deadly attacks on Kyiv, alongside ongoing Houthi drone targeting of Riyadh and tanker incidents in the Hormuz, representing a significant escalation in active conflict zones.",
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+        "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
       ],
       "data_source": "rss"
     }
