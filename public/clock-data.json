@@ -1,8 +1,8 @@
 {
   "baseline": 85.0,
-  "rotation_index": 2,
-  "last_run_category": "conflict",
-  "last_run_time": "2026-12-26 04:29:38 UTC",
+  "rotation_index": 3,
+  "last_run_category": "climate",
+  "last_run_time": "2026-12-26 14:41:43 UTC",
   "categories": {
     "nuclear": {
       "label": "Nuclear",
@@ -19,8 +19,8 @@
     "climate": {
       "label": "Climate",
       "cumulative_delta": -4.6,
-      "last_attempted": "2026-12-24 15:26:19 UTC",
-      "last_updated": "2026-12-20 16:47:11 UTC"
+      "last_attempted": "2026-12-26 14:41:43 UTC",
+      "last_updated": "2026-12-26 14:41:43 UTC"
     },
     "biosecurity": {
       "label": "Biosecurity",
@@ -42,18 +42,6 @@
     }
   },
   "history": [
-    {
-      "time": "2026-11-29 22:27:27 UTC",
-      "category": "climate",
-      "status": "updated",
-      "delta": 0.0,
-      "direction": "steady",
-      "rationale": "The headline discusses the displacement of Guatemalans due to the climate crisis, but does not present a new development or escalation of the climate crisis itself, rather a consequence of it in relation to US policy.",
-      "sources": [
-        "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown"
-      ],
-      "data_source": "rss"
-    },
     {
       "time": "2026-11-30 06:01:22 UTC",
       "category": "biosecurity",
@@ -469,6 +457,19 @@
         "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
         "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
         "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
+      ],
+      "data_source": "rss"
+    },
+    {
+      "time": "2026-12-26 14:41:43 UTC",
+      "category": "climate",
+      "status": "updated",
+      "delta": 0.0,
+      "direction": "steady",
+      "rationale": "The headlines discuss the aftermath of Hurricane Melissa and potential renewed interest in the climate crisis due to El Ni\u00f1o, but do not present a new escalation or de-escalation of climate impacts beyond what has been recently assessed.",
+      "sources": [
+        "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+        "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis"
       ],
       "data_source": "rss"
     }
