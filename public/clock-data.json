@@ -1,8 +1,8 @@
 {
   "baseline": 85.0,
-  "rotation_index": 2,
-  "last_run_category": "conflict",
-  "last_run_time": "2026-12-30 01:13:14 UTC",
+  "rotation_index": 3,
+  "last_run_category": "climate",
+  "last_run_time": "2026-12-30 11:34:41 UTC",
   "categories": {
     "nuclear": {
       "label": "Nuclear",
@@ -19,7 +19,7 @@
     "climate": {
       "label": "Climate",
       "cumulative_delta": -4.6,
-      "last_attempted": "2026-12-28 04:38:35 UTC",
+      "last_attempted": "2026-12-30 11:34:41 UTC",
       "last_updated": "2026-12-26 14:41:43 UTC"
     },
     "biosecurity": {
@@ -42,11 +42,6 @@
     }
   },
   "history": [
-    {
-      "time": "2026-12-06 22:39:38 UTC",
-      "category": "climate",
-      "status": "no_data"
-    },
     {
       "time": "2026-12-07 06:02:33 UTC",
       "category": "biosecurity",
@@ -472,6 +467,11 @@
         "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss"
       ],
       "data_source": "rss"
+    },
+    {
+      "time": "2026-12-30 11:34:41 UTC",
+      "category": "climate",
+      "status": "no_data"
     }
   ]
 }
