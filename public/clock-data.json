@@ -1,8 +1,8 @@
 {
   "baseline": 85.0,
-  "rotation_index": 1,
-  "last_run_category": "nuclear",
-  "last_run_time": "2026-12-29 19:47:07 UTC",
+  "rotation_index": 2,
+  "last_run_category": "conflict",
+  "last_run_time": "2026-12-30 01:13:14 UTC",
   "categories": {
     "nuclear": {
       "label": "Nuclear",
@@ -12,9 +12,9 @@
     },
     "conflict": {
       "label": "Conflict",
-      "cumulative_delta": 3.9,
-      "last_attempted": "2026-12-27 20:20:30 UTC",
-      "last_updated": "2026-12-27 20:20:30 UTC"
+      "cumulative_delta": 4.5,
+      "last_attempted": "2026-12-30 01:13:14 UTC",
+      "last_updated": "2026-12-30 01:13:14 UTC"
     },
     "climate": {
       "label": "Climate",
@@ -42,19 +42,6 @@
     }
   },
   "history": [
-    {
-      "time": "2026-12-06 12:52:08 UTC",
-      "category": "conflict",
-      "status": "updated",
-      "delta": 0.1,
-      "direction": "worse",
-      "rationale": "Headlines indicate the potential expansion of the Gulf war and reports of individuals dying on the front lines of Russia's war, suggesting a continued and potentially widening scope of active conflicts.",
-      "sources": [
-        "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
-        "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries"
-      ],
-      "data_source": "rss"
-    },
     {
       "time": "2026-12-06 22:39:38 UTC",
       "category": "climate",
@@ -470,6 +457,21 @@
       "time": "2026-12-29 19:47:07 UTC",
       "category": "nuclear",
       "status": "no_data"
+    },
+    {
+      "time": "2026-12-30 01:13:14 UTC",
+      "category": "conflict",
+      "status": "updated",
+      "delta": 0.6,
+      "direction": "worse",
+      "rationale": "The headlines indicate an escalation of conflict, with Trump's strikes on Cuba prompting a war powers debate, Zelenskyy warning of a major Russian attack, and ongoing fighting in Yemen, all contributing to a worsening global security situation.",
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss"
+      ],
+      "data_source": "rss"
     }
   ]
 }
